@@ -9,7 +9,7 @@ loginForm.addEventListener('submit', (e) => {
 
   // Static credential check
   if (user === "admin" && pass === "1234") {
-    message.innerText = "Login Successful! Welcome.";
+    message.innerText = "Login Successful.";
     message.style.color = "green";
     // window.location.href = "dashboard.html"; // Optional redirect
   } else {
